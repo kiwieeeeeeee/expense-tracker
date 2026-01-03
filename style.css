@@ -1,0 +1,160 @@
+:root {
+  --bg: #0b0b10;
+  --card: #161620;
+
+  --rose: #ff6f91;
+  --sage: #6fc2b0;
+
+  --text: #f5f5f7;
+  --muted: #9ca3af;
+  --border: #2f2f44;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+}
+
+/* Background orbs */
+.orb {
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  filter: blur(140px);
+  opacity: 0.5;
+  z-index: -1;
+}
+
+.orb.pink {
+  background: var(--rose);
+  top: -120px;
+  left: -120px;
+}
+
+.orb.green {
+  background: var(--sage);
+  bottom: -120px;
+  right: -120px;
+}
+
+/* Layout */
+.container {
+  max-width: 420px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--rose);
+  letter-spacing: 1px;
+}
+
+.tagline {
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+
+/* Hero total */
+.total {
+  background: var(--rose);
+  color: #0b0b10;
+  padding: 18px;
+  border-radius: 20px;
+  font-size: 22px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* Section headings */
+h2 {
+  margin: 40px 0 15px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: var(--rose);
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 3px;
+  margin: 8px auto;
+  background: var(--rose);
+  border-radius: 10px;
+}
+
+/* Cards */
+.card, .expense {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #12121a;
+  color: var(--text);
+}
+
+/* Button */
+button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: 28px;
+  border: none;
+  background: var(--rose);
+  color: #0b0b10;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Monthly total */
+.monthly-total {
+  margin-top: 15px;
+  font-size: 26px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  color: var(--rose);
+}
+
+/* Divider */
+.divider {
+  height: 1px;
+  background: var(--border);
+  margin: 40px 0;
+}
+
+/* Footer */
+.footer {
+  margin-top: 35px;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 1px;
+}
+
+canvas {
+  margin-top: 20px;
+}
+
+
+

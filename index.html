@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Work & wages diary</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <!-- Background orbs -->
+  <div class="orb pink"></div>
+  <div class="orb green"></div>
+
+  <div class="container">
+
+    <h1>WORK & WAGES DIARY</h1>
+    <p class="tagline">financial discipline, unapologetically.</p>
+
+    <!-- HERO TOTAL -->
+    <div class="total">
+      Today’s Spend ₹<span id="total">0</span>
+    </div>
+
+    <!-- ADD EXPENSE -->
+    <div class="card">
+      <input type="number" id="amount" placeholder="Amount 💸">
+
+      <select id="category">
+        <option value="Meal">🍔 Meal</option>
+        <option value="Entertainment">🎬 Entertainment</option>
+        <option value="Shopping">🛍️ Shopping</option>
+        <option value="Travel">🚕 Travel</option>
+        <option value="Study">📚 Study</option>
+        <option value="Self Care">💄 Self Care</option>
+      </select>
+
+      <input type="text" id="note" placeholder="Note (optional)">
+      <input type="date" id="date">
+
+      <button onclick="addExpense()">Add Expense</button>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- MONTHLY -->
+    <h2>Monthly Spend</h2>
+    <div class="card">
+      <select id="monthPicker" onchange="calculateMonthlySpend()">
+        <option value="">Select Month</option>
+        <option value="0">January</option>
+        <option value="1">February</option>
+        <option value="2">March</option>
+        <option value="3">April</option>
+        <option value="4">May</option>
+        <option value="5">June</option>
+        <option value="6">July</option>
+        <option value="7">August</option>
+        <option value="8">September</option>
+        <option value="9">October</option>
+        <option value="10">November</option>
+        <option value="11">December</option>
+      </select>
+
+      <p class="monthly-total">
+        ₹<span id="monthlyTotal">0</span>
+      </p>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- HISTORY -->
+    <h2>Expense History</h2>
+
+    <select id="filter" onchange="filterExpenses()">
+      <option value="All">All Categories</option>
+      <option value="Meal">Meal</option>
+      <option value="Entertainment">Entertainment</option>
+      <option value="Shopping">Shopping</option>
+      <option value="Travel">Travel</option>
+      <option value="Study">Study</option>
+      <option value="Self Care">Self Care</option>
+    </select>
+
+    <div id="list"></div>
+
+    <!-- CHART -->
+    <h2>Spending Breakdown</h2>
+    <canvas id="expenseChart"></canvas>
+
+    <p class="footer">discipline looks good on me.</p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
